@@ -10,10 +10,8 @@ Components:
 * [VS Code](#vs-code)
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
-* FRC Software - both FRC Update Suite(#frc-update-suite-(2019)) and Development tools(#development-tools-for-java-and-c++)
-* Vendor Libraries (CTRE, Mindsensors) - use [last year's software](https://github.com/AGHSEagleRobotics/frc-1388-2018/wiki/Installation-Instructions-and-Notes---FRC-2018#Motor_Controller_Libraries) **## NOT YET VERIFIED ##**  
--> [For CTRE, use Phoenix version 5.8.1 or newer.](https://www.chiefdelphi.com/forums/showpost.php?p=1786758&postcount=121)  
--> Mindsensors library integration is not working.  Not sure if the FRC Beta supports it yet.  
+* FRC Software - both [FRC Update Suite](#frc-update-suite-(2019)) and [Development tools](#development-tools-for-java-and-c++)
+* [Vendor Libraries (CTRE, Mindsensors)](#vendor-libraries)
 
 ***
 # OpenJDK 11
@@ -175,7 +173,7 @@ Installation instructions from [Installing C++ and Java Development Tools for FR
 # Vendor Libraries
 Vendor Libraries for software use (CTRE, Mindsensors)
 
-* CTRE Installation
+* **CTRE Installation**
 
  Instructions from [Chief Delphi](https://www.chiefdelphi.com/t/2019-kickoff-release-of-ctre-phoenix/335724):
 
@@ -189,6 +187,5 @@ Vendor Libraries for software use (CTRE, Mindsensors)
   * Agree to terms/licensing
 
 * Mindsensors Installation
-
 **NEEDS TO BE RESEARCHED**
 
