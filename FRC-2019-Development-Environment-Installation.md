@@ -176,8 +176,7 @@ Vendor Libraries for software use (CTRE, Mindsensors)
 
 Instructions from [Chief Delphi](https://www.chiefdelphi.com/t/2019-kickoff-release-of-ctre-phoenix/335724):
 
-1. Download the CTRE Phoenix Framework Installer from [CTRE page](http://www.ctr-electronics.com/control- 
-   system/hro.html#product_tabs_technical_resources)
+1. Download the CTRE Phoenix Framework Installer from [CTRE page](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources)
 
 1. Run the installer:
 
