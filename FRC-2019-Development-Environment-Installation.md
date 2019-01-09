@@ -10,7 +10,7 @@ Components:
 * [VS Code](#vs-code)
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
-* FRC Software - use [last year's software](https://github.com/AGHSEagleRobotics/frc-1388-2018/wiki/Installation-Instructions-and-Notes---FRC-2018#FRC_Software) **## NOT YET VERIFIED ##**
+* FRC Software - both FRC Update Suite(#frc-update-suite-(2019)) and Development tools(#development-tools-for-java-and-c++)
 * Vendor Libraries (CTRE, Mindsensors) - use [last year's software](https://github.com/AGHSEagleRobotics/frc-1388-2018/wiki/Installation-Instructions-and-Notes---FRC-2018#Motor_Controller_Libraries) **## NOT YET VERIFIED ##**  
 -> [For CTRE, use Phoenix version 5.8.1 or newer.](https://www.chiefdelphi.com/forums/showpost.php?p=1786758&postcount=121)  
 -> Mindsensors library integration is not working.  Not sure if the FRC Beta supports it yet.  
@@ -127,3 +127,68 @@ In the First Start Wizard, use defaults _except_:
   Email: `programming@eaglerobotics.com`  
   _(Note: You should **always** check `Set author` and use your own email address when committing.
   This user information is a default value, which is required by Git.)_
+
+***
+# FRC Update Suite (2019)
+FRC software for 2019 install
+
+Installation instructions from [Installing the FRC Update Suite (All Languages)](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027504-installing-the-frc-update-suite-all-languages).
+
+1. Recommended to uninstall old versions of National Instrument (from previous years/pre-season)
+
+2 Download the FRC 2019 Update Suite from [here](http://www.ni.com/download/first-robotics-software-2017/7904/en/)
+* Note: The download requires the decryption key from the FRC kick-off broadcast: $Robots&in#SPACE!!
+
+3. Run the installer:
+* Make sure all products listed are selected to install when asked
+
+* When asked if whether the user would like to search for important messages and updates on National Instrument Products, the FRC Instruction page recommends to uncheck the box
+
+* When asked to enter a Full Name, Organization, and Serial Number, the FRC Instruction pages says to enter the name, organization, and serial number from the Team Registration System (in the Password/Voucher code section).
+
+* Accept the next following license agreements
+
+* Make sure to check the box to "Run License Manager to activate the products"
+
+* The National Instrument Activation Wizard should open up, enter login information, and continue
+
+* Within the next window, the serial number should appear in all boxes, and finally activate, and continue to finish
+
+***
+# Development tools for Java and C++
+Installing the development tools for Java and C++ (WPI Library)
+
+Installation instructions from [Installing C++ and Java Development Tools for FRC](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027503-installing-c-and-java-development-tools-for-frc).
+
+1. If on Windows 7, the FRC Instruction page states to install the NI Update or .NET Version 4.62 (or later) before proceeding with the install of VSCode for FRC. The stand alone .NET installer is [here](https://support.microsoft.com/en-us/help/3151800/the-net-framework-4-6-2-offline-installer-for-windows).
+
+2. Download the appropriate installer (32 bit or 64 bit) from [GitHub](https://github.com/wpilibsuite/allwpilib/releases).
+
+3. Run the installer:
+* Choose whether to install on the machine for all users, or current user
+
+* Choose whether to install VS Code (if user currently does not have it) or select the existing VS code download
+
+* Make sure all boxes are checked before executing install
+
+***
+# Vendor Libraries
+Vendor Libraries for software use (CTRE, Mindsensors)
+
+* CTRE Installation
+
+ Instructions from [Chief Delphi](https://www.chiefdelphi.com/t/2019-kickoff-release-of-ctre-phoenix/335724):
+
+ 1. Download the CTRE Phoenix Framework Installer from [CTRE page](http://www.ctr-electronics.com/control- 
+ system/hro.html#product_tabs_technical_resources)
+
+ 2. Run the installer:
+
+  * Make sure the box for C++/Java is checked
+
+  * Agree to terms/licensing
+
+* Mindsensors Installation
+
+**NEEDS TO BE RESEARCHED**
+
