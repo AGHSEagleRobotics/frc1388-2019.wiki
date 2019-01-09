@@ -1,9 +1,4 @@
-# **THESE STEPS HAVE BEEN COPIED FROM THE BETA INSTRUCTIONS, AND NEED TO BE UPDATED**
-
-
-These are the steps to follow to install the FRC 2019 Beta development environment.
-These instructions are based on the documentation at http://wpilib.screenstepslive.com/s/currentCS/m/79833.
-There is an announcement on [Chief Delphi](https://www.chiefdelphi.com/forums/showthread.php?t=166071).
+These are the steps to follow to install the FRC 2019 development environment.
 
 Components:
 * [OpenJDK 11](#openjdk-11)
