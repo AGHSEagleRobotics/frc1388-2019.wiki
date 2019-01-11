@@ -108,9 +108,9 @@ Installation instructions from [Installing the FRC Update Suite (All Languages)]
    the FRC Instruction page recommends to uncheck the box.
 
    * When asked to enter a Full Name, Organization, and Serial Number, enter:
-     Name: **AGHS Eagle Robotics Team 1388**
-     Organization: **Eagle Robotics Team 1388**
-     Serial Number: **B04P64594**
+      * Name: **AGHS Eagle Robotics Team 1388**
+      * Organization: **Eagle Robotics Team 1388**
+      * Serial Number: **B04P64594**
 
    * Accept the next following license agreements.
 
