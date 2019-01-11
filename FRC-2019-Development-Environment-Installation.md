@@ -4,7 +4,7 @@ Components:
 * [OpenJDK 11](#openjdk-11)
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
-* [FRC Update Suite](#frc-update-suite) (2019)
+* [FRC Update Suite (National Instrument Software)](#frc-update-suite-national-instrument-software) (2019)
 * [Development tools](#development-tools) for Java and C++
 * [Vendor Libraries](#vendor-libraries)
 * [Building robot code](#building-robot-code)
@@ -90,7 +90,7 @@ In the First Start Wizard, use defaults _except_:
   This user information is a default value, which is required by Git.)_
 
 ***
-# FRC Update Suite
+# FRC Update Suite (National Instrument Software)
 **FRC software for 2019 install**
 
 Installation instructions from [Installing the FRC Update Suite (All Languages)](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027504-installing-the-frc-update-suite-all-languages).
@@ -98,8 +98,7 @@ Installation instructions from [Installing the FRC Update Suite (All Languages)]
 1. Recommended to uninstall old versions of National Instrument (from previous years/pre-season).
 
 1. Download the FRC 2019 Update Suite from [here](http://www.ni.com/download/first-robotics-software-2017/7904/en/).
-   * Note: The download requires the decryption key from the FRC kick-off broadcast: **$Robots&in#SPACE!!**
-   * Another note: Installing the FRC 2019 Update Suite is same thing as installing the National Instrument software
+   * Note: Installing the FRC 2019 Update Suite is same thing as installing the National Instrument software
 
 1. Run the installer:
    * Make sure all products listed are selected to install when asked.
@@ -108,8 +107,10 @@ Installation instructions from [Installing the FRC Update Suite (All Languages)]
    Products, 
    the FRC Instruction page recommends to uncheck the box.
 
-   * When asked to enter a Full Name, Organization, and Serial Number, the FRC Instruction pages says to enter the name, 
-     organization, and serial number: **B04P64594**
+   * When asked to enter a Full Name, Organization, and Serial Number, enter:
+     Name: **AGHS Eagle Robotics Team 1388**
+     Organization: **Eagle Robotics Team 1388**
+     Serial Number: **B04P64594**
 
    * Accept the next following license agreements.
 
@@ -139,7 +140,7 @@ Installation instructions from [Installing C++ and Java Development Tools for FR
 
 ***
 # Vendor Libraries
-Vendor Libraries for software use (CTRE, Mindsensors)
+Vendor Libraries for software use (CTRE)
 
 **CTRE Installation**
 
