@@ -13,6 +13,8 @@ Components:
 # OpenJDK 11
 Java Development Kit
 
+**NOTE:** OpenJDK is included with WPILib Installation
+
 Download page: https://jdk.java.net/11/  
 Download link: https://download.java.net/java/ga/jdk11/openjdk-11_windows-x64_bin.zip  
 
