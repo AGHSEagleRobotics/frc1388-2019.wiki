@@ -117,6 +117,8 @@ Installation instructions from [Installing the FRC Update Suite (All Languages)]
    * Make sure to check the box to "Run License Manager to activate the products".
 
    * The National Instrument Activation Wizard should open up, enter login information, and continue.
+       * Email: **aghseaglerobotics@gmail.com**
+       * Password: **Team1388**
 
    * Within the next window, the serial number should appear in all boxes, and finally activate, and continue to finish.
 
