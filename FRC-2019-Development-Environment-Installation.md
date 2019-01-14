@@ -148,6 +148,9 @@ Vendor Libraries for software use (CTRE)
 
 **CTRE Installation**
 
+**_NOTE: This section is incomplete.
+Please consult [CTRE documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html) for installation and setup of CTRE development software, device firmware and RoboRIO drivers._**
+
 Instructions from [Chief Delphi](https://www.chiefdelphi.com/t/2019-kickoff-release-of-ctre-phoenix/335724):
 
 1. Download the CTRE Phoenix Framework Installer from [CTRE page](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources). As of writing this, the current version of the CTRE Phoenix Framework installer is version **5.12.0.1.**
