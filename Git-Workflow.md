@@ -84,3 +84,64 @@ It is recommended that you use the left and right panes to copy code. You can th
 - TortoiseGit > Push
   - Local: `master`, Remote: `master`
   - Click `OK`
+
+# Excercise
+
+To thoroughly understand this process, it's good to practice this workflow.
+
+- Create an empty directory anywhere on you computer
+- Enter the directory
+- Create a file named `test.txt`
+- Write "master: line 1" on the first line of `test.txt`
+- Save the file
+- TortoiseGit > Git create repository here
+- Click `OK`
+- TortoiseGit > Commit -> master
+- Write "master 1" in the message
+- Enable the checkbox next to `test.txt`
+- Click `Commit`
+- TortoiseGit > Revision Graph
+
+- Write "branch: line 1" on the second line of `test.txt`
+- Save the file
+- TortoiseGit > Commit -> master
+- Enable the `new branch` checkbox
+- Name the branch "branch"
+- Write "branch 1" in the message
+- enable the checkbox next to `test.txt`
+- Click `Commit`
+- TortoiseGit > Revision Graph
+
+- TortoiseGit > SwitchTo / Checkout
+  - Switch to > Branch: `master`
+  - Click `OK`
+- Write "master: line 2" on the second line of `test.txt`
+- TortoiseGit > Commit -> master
+- Write "master 2" in the message
+- Enable the checkbox next to `test.txt`
+- Click `Commit`
+- TortoiseGit > Revision Graph
+
+- TortoiseGit > SwitchTo / Checkout
+  - Switch to > Branch: `branch`
+  - Click `OK`
+- TortoiseGit > Rebase
+  - Branch: `branch`, Upstream: master
+  - Click `Start Rebase`
+- Right-click `test.txt` in the rebase window and click `Edit Conflicts`
+  - Right-click the red text in the left pane and select `Use this text block`
+  - Highlight line 2 in the right pane and copy it
+  - Paste it into the bottom pane on line 3
+  - Click `Save`
+  - Click `Mark as resolved`
+  - Exit the 3-way editor
+  - Make sure `test.txt` says "master: line 1" then "master: line 2" and then "branch: line 1" each on their own lines
+  - Click `Commit` in the rebase window
+- TortoiseGit > Revision Graph
+- TortoiseGit > SwitchTo / Checkout
+  - Switch to > Branch: `master`
+  - Click `OK`
+- TortoiseGit > Merge
+  - From > Branch: `branch`
+  - Click `OK`
+- TortoiseGit > Revision Graph
