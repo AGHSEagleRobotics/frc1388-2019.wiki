@@ -166,8 +166,16 @@ Instructions from [Chief Delphi](https://www.chiefdelphi.com/t/2019-kickoff-rele
 
 **Steps to successfully build the robot code on FRC VS Code**
 
-1. Go through Robot Builder to create the robot framework.
-1. After importing to Java, go to VS Code and open the project folder created.
+1. In VS Code, use the command WPILib: Create a new project
+1. In the New Project Creator:
+   1. Select project type: Template
+   1. Select language: Java
+   1. Select project base: Command Robot
+   1. Select a new project folder:  C:\Users\Programming\workspace
+   1. Enter a project name - your choice, but make it identifiable as your personal project
+   1. Enter team number: 1388
+   1. Generate Project
+1. After generating the project, open the project folder.
 1. Within VS Code, right click **build.gradle** and click **Manage vendor libraries**
 1. Click **Install new libraries (offline)** at the top
 1. Check the box for CTRE and hit OK.
